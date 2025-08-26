@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Site Acessível — Sustentabilidade e Mudanças Climáticas</title>
+  <style>
+    :root{font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; color-scheme: light dark}
+    body{margin:0;line-height:1.45;background:#0b0b0b;color:#f5f5f5}
+    a{color:inherit}
+    header, nav, main, footer, article, section, aside{padding:1rem}
+    .container{max-width:900px;margin:0 auto;padding:1rem}
+    header{background:linear-gradient(90deg,#111,#151515);border-bottom:1px solid #222}
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .logo{width:48px;height:48px;border-radius:8px;background:#222;display:inline-grid;place-items:center}
+    nav ul{display:flex;gap:.5rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+    nav a{display:inline-block;padding:.35rem .6rem;border-radius:6px}
+    main{background:linear-gradient(180deg,#070707,#0b0b0b)}
+    .grid{display:grid;grid-template-columns:1fr;gap:1rem}
+    @media(min-width:880px){.grid{grid-template-columns:2fr 1fr}}
+    .card{background:#0f0f0f;padding:1rem;border-radius:10px;border:1px solid #1a1a1a}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .skip-link{position:absolute;left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem .75rem;border-radius:6px;z-index:999;transform:translateY(-120%);transition:transform .15s}
+    .skip-link:focus{transform:translateY(0)}
+    footer{border-top:1px solid #222;background:#090909}
+    button,input,textarea,select{font:inherit}
+  </style>
+</head>
+<body>
+  <a href="#maincontent" class="skip-link">Pular para o conteúdo</a>
+
+  <header role="banner">
+    <div class="container brand" aria-label="Cabeçalho do site">
+      <div class="logo" aria-hidden="true">🌍</div>
+      <div>
+        <h1 id="site-title" style="margin:.1rem 0;">Sustentabilidade e Mudanças Climáticas</h1>
+        <p style="margin:0;font-size:.9rem;color:#bfbfbf">Construindo um futuro acessível e consciente</p>
+      </div>
+    </div>
+
+    <nav aria-label="Navegação principal" class="container" role="navigation">
+      <ul>
+        <li><a href="#introducao">Introdução</a></li>
+        <li><a href="#impactos">Impactos</a></li>
+        <li><a href="#acoes">Ações Sustentáveis</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="maincontent" tabindex="-1" role="main">
+    <div class="container grid">
+      <article class="card" id="introducao" aria-labelledby="introducao-title">
+        <h2 id="introducao-title">Introdução</h2>
+        <p>A crise climática é um dos maiores desafios da sociedade atual. Este site busca informar, conscientizar e propor ações práticas para reduzir os impactos das mudanças climáticas.</p>
+        <figure>
+            <img src="incendio-em-plantacao-de-cana-de-acucar-em-dumont-sp-em-24-de-agosto-de-2024-1724673764817_v2_900x506.jpg" alt="Imagem ilustrando queimadas em florestas" width="350" height="300">
+        </figure>
+      </article>
+      
+
+      <article class="card" id="impactos" aria-labelledby="impactos-title">
+        <h2 id="impactos-title">Impactos das Mudanças Climáticas</h2>
+        <section>
+          <h3>Ambiente</h3>
+          <p>Secas, enchentes e perda da biodiversidade são consequências diretas das mudanças climáticas.</p>
+        </section>
+        <section>
+          <h3>Sociedade</h3>
+          <p>A crise climática intensifica desigualdades sociais, afeta a segurança alimentar e causa migrações forçadas.</p>
+        </section>
+        <figure>
+          <img src="Gemini_Generated_Image_g9yudjg9yudjg9yu.png" alt="Imagem ilustrando queimadas em florestas" width="400" height="300">
+          <figcaption>Queimadas são um dos principais agravantes da crise climática.</figcaption>
+        </figure>
+      </article>
+
+      <aside class="card" id="acoes" aria-labelledby="acoes-title">
+        <h2 id="acoes-title">Ações Sustentáveis</h2>
+        <ul>
+          <li>Reduzir o consumo de energia e optar por fontes renováveis</li>
+          <li>Diminuir o uso de plásticos descartáveis</li>
+          <li>Incentivar o transporte coletivo e o uso de bicicletas</li>
+          <li>Promover reciclagem e reaproveitamento de materiais</li>
+        </ul>
+
+        <section id="contato" aria-labelledby="contato-title">
+          <h3 id="contato-title">Envie sua sugestão</h3>
+          <form action="#" method="post">
+            <div style="margin-bottom:.5rem">
+              <label for="nome">Nome</label><br>
+              <input id="nome" name="nome" type="text" required aria-required="true">
+            </div>
+
+            <div style="margin-bottom:.5rem">
+              <label for="email">E‑mail</label><br>
+              <input id="email" name="email" type="email" required aria-required="true">
+            </div>
+
+            <div style="margin-bottom:.5rem">
+              <label for="mensagem">Mensagem</label><br>
+              <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Enviar</button>
+          </form>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>© 2025 — Projeto educativo sobre <strong>Sustentabilidade</strong>. Desenvolvido por Marcos.</p>
+      <nav aria-label="Links de rodapé">
+        <ul style="list-style:none;padding:0;margin:0;display:flex;gap:.5rem">
+          <li><a href="#impactos">Impactos</a></li>
+          <li><a href="#acoes">Ações</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('submit', function(e){
+      if(e.target.closest('form')){
+        e.preventDefault();
+        alert('Mensagem enviada (simulação).');
+      }
+    });
+  </script>
+</body>
+</html>
